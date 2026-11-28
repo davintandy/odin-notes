@@ -5,7 +5,7 @@ My personal notes and summaries as I work through The Odin Project and learn web
 ---
 
 ## Progress Dashboard
-- **Current Module:** [Function Basics](https://www.theodinproject.com/lessons/foundations-function-basics)
+- **Current Module:** [Problem Solving](https://www.theodinproject.com/lessons/foundations-problem-solving)
 - **Status:** Active
 
 ---
@@ -45,6 +45,7 @@ My personal notes and summaries as I work through The Odin Project and learn web
   - [Variables and Operators](./01-foundations/06-javascript-basics/01-variables-and-operators.md)
   - [Data Types and Conditionals](./01-foundations/06-javascript-basics/02-data-types-and-conditionals.md)
   - [JavaScript Developer Tools](./01-foundations/06-javascript-basics/03-javascript-developer-tools.md)
+  - [Function Basics](./01-foundations/06-javascript-basics/04-function-basics.md)
 
 ---
 
