@@ -5,7 +5,7 @@ My personal notes and summaries as I work through The Odin Project and learn web
 ---
 
 ## Progress Dashboard
-- **Current Module:** [Understanding Errors](https://www.theodinproject.com/lessons/foundations-understanding-errors)
+- **Current Module:** [Clean Code](https://www.theodinproject.com/lessons/foundations-clean-code)
 - **Status:** Active
 
 ---
@@ -47,6 +47,7 @@ My personal notes and summaries as I work through The Odin Project and learn web
   - [JavaScript Developer Tools](./01-foundations/06-javascript-basics/03-javascript-developer-tools.md)
   - [Function Basics](./01-foundations/06-javascript-basics/04-function-basics.md)
   - [Problem Solving](./01-foundations/06-javascript-basics/05-problem-solving.md)
+  - [Understanding Errors](./01-foundations/06-javascript-basics/06-understanding-errors.md)
 
 ---
 
